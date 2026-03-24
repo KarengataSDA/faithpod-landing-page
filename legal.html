@@ -173,6 +173,17 @@
       .info-card i { color: var(--bs-primary); font-size: 1.2rem; margin-top: 2px; }
       .info-card p { margin: 0; font-size: .9rem; opacity: .9; }
 
+      /* Book Demo button on dark navbar */
+      .fbs__net-navbar .btn.btn-primary {
+        background-color: #fff !important;
+        color: #000 !important;
+        border-color: #fff !important;
+      }
+      .fbs__net-navbar .btn.btn-primary:hover {
+        background-color: rgba(255,255,255,.85) !important;
+        border-color: rgba(255,255,255,.85) !important;
+      }
+
       /* Navbar white text override */
       .fbs__net-navbar.dark a,
       .fbs__net-navbar.dark ul li a,
@@ -190,27 +201,17 @@
 
       /* Back link */
       .back-link {
-        color: var(--bs-body-color);
+        color: #fff;
         text-decoration: none;
         font-size: .875rem;
         display: inline-flex;
         align-items: center;
         gap: .4rem;
-        opacity: .7;
-        transition: opacity .2s;
+        opacity: .85;
+        transition: opacity .2s, color .2s;
       }
-      .back-link:hover { opacity: 1; color: var(--bs-primary); }
+      .back-link:hover { opacity: 1; color: #fff; }
 
-      /* Footer */
-      .legal-page-footer {
-        background: var(--footer-bg, #111);
-        color: rgba(255,255,255,.6);
-        padding: 2rem 0;
-        font-size: .875rem;
-        text-align: center;
-      }
-      .legal-page-footer a { color: rgba(255,255,255,.6); text-decoration: none; }
-      .legal-page-footer a:hover { color: #fff; }
     </style>
   </head>
   <body>
@@ -397,7 +398,7 @@
 
                 <div class="legal-section-block" id="p-intro">
                   <h2>1. Introduction</h2>
-                  <p>Faithpod ("we", "us", "our") is committed to protecting the personal information of our users and the members of the churches they serve. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you use our platform.</p>
+                  <p>Faithpod is committed to protecting the personal information of our users and the members of the churches they serve. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you use our platform.</p>
                 </div>
 
                 <div class="legal-section-block" id="p-collect">
@@ -476,18 +477,13 @@
                   <p>We use cookies to maintain your session, remember your preferences, and analyse platform usage. You can control cookie settings through your browser. Disabling cookies may affect some platform features.</p>
                 </div>
 
-                <div class="legal-section-block" id="p-children">
-                  <h2>9. Children's Privacy</h2>
-                  <p>Faithpod is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately at <a href="mailto:privacy@faithpod.io">privacy@faithpod.io</a>.</p>
-                </div>
-
                 <div class="legal-section-block" id="p-changes">
-                  <h2>10. Changes to This Policy</h2>
+                  <h2>9. Changes to This Policy</h2>
                   <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via email or a prominent notice on our platform. Your continued use of Faithpod after changes constitutes your acceptance of the updated policy.</p>
                 </div>
 
                 <div class="legal-section-block" id="p-contact">
-                  <h2>11. Contact Us</h2>
+                  <h2>10. Contact Us</h2>
                   <p>For privacy-related questions or requests, contact us at <a href="mailto:privacy@faithpod.io">privacy@faithpod.io</a> or write to us at Faithpod HQ, Nairobi, Kenya.</p>
                 </div>
 
@@ -529,15 +525,14 @@
                 <a href="#p-retention">6. Data Retention</a>
                 <a href="#p-rights">7. Your Rights</a>
                 <a href="#p-cookies">8. Cookies</a>
-                <a href="#p-children">9. Children's Privacy</a>
-                <a href="#p-changes">10. Changes to Policy</a>
-                <a href="#p-contact">11. Contact Us</a>
+                <a href="#p-changes">9. Changes to Policy</a>
+                <a href="#p-contact">10. Contact Us</a>
               </div>
 
               <div class="mt-4 p-3 rounded-3" style="background:rgba(var(--bs-primary-rgb),.06); border:1px solid rgba(var(--bs-primary-rgb),.12);">
                 <p class="fw-semibold mb-1" style="font-size:.9rem;">Questions?</p>
                 <p class="mb-2" style="font-size:.82rem; opacity:.75;">Our team is happy to help clarify anything in these documents.</p>
-                <a href="mailto:info@faithpod.io" class="btn btn-primary py-2 w-100" style="font-size:.85rem;">Email Us</a>
+                <a href="mailto:info@faithpod.io" class="btn btn-primary py-2 w-100" style="font-size:.85rem; color:#fff !important;">Email Us</a>
               </div>
             </div>
           </div>
@@ -548,18 +543,52 @@
     </main>
 
     <!-- ======= Footer =======-->
-    <footer class="legal-page-footer">
+    <footer class="footer pt-5 pb-5">
       <div class="container">
-        <p class="mb-1">&copy; <script>document.write(new Date().getFullYear());</script> Faithpod. All rights reserved.</p>
-        <p class="mb-0">
-          <a href="legal.html#terms">Terms &amp; Conditions</a>
-          <span class="mx-2">&middot;</span>
-          <a href="legal.html#privacy">Privacy Policy</a>
-          <span class="mx-2">&middot;</span>
-          <a href="mailto:info@faithpod.io">info@faithpod.io</a>
-        </p>
+        <div class="row justify-content-between mb-5 g-xl-5">
+          <div class="col-md-4 mb-5 mb-lg-0">
+            <h3 class="mb-3">About Faithpod</h3>
+            <p class="mb-4">Faithpod is an all-in-one church management platform. We help churches manage their members, finances, communication, and giving — simply and efficiently, from anywhere.</p>
+          </div>
+          <div class="col-md-7">
+            <div class="row g-2">
+              <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                <h3 class="mb-3">Company</h3>
+                <ul class="list-unstyled">
+                  <li><a href="index.html#about">About Us</a></li>
+                  <li><a href="#">Careers <span class="badge ms-1">we're hiring</span></a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="legal.html">Terms &amp; Conditions</a></li>
+                  <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                </ul>
+              </div>
+              <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                <h3 class="mb-3">Platform</h3>
+                <ul class="list-unstyled">
+                  <li><a href="index.html#features">Features</a></li>
+                  <li><a href="index.html#how-it-works">How It Works</a></li>
+                  <li><a href="#">Documentation</a></li>
+                  <li><a href="#">Status</a></li>
+                </ul>
+              </div>
+              <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-contact">
+                <h3 class="mb-3">Contact</h3>
+                <p class="d-flex mb-3"><i class="bi bi-geo-alt-fill me-3"></i><span>Faithpod HQ</span></p><a class="d-flex mb-3" href="mailto:info@faithpod.io"><i class="bi bi-envelope-fill me-3"></i><span>info@faithpod.io</span></a><a class="d-flex mb-3" href="tel://+254716402525"><i class="bi bi-telephone-fill me-3"></i><span>+254716402525</span></a><a class="d-flex mb-3" href="#"><i class="bi bi-globe me-3"></i><span>faithpod.io</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row credits pt-3">
+          <div class="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
+            &copy;
+            <script>document.write(new Date().getFullYear());</script> Faithpod.
+             All rights reserved. Built with <i class="bi bi-heart-fill text-danger"></i> for churches everywhere.
+          </div>
+          <div class="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-1"><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html">Terms of Service</a></div>
+        </div>
       </div>
     </footer>
+    <!-- End Footer-->
 
     <!-- ======= Back to Top =======-->
     <button id="back-to-top"><i class="bi bi-arrow-up-short"></i></button>
