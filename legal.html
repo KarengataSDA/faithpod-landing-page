@@ -28,27 +28,20 @@
     <style>
       /* ── Page-specific styles ── */
       .legal-hero {
-        background: linear-gradient(135deg, #000 0%, #1a1a2e 60%, #16213e 100%);
+        background: linear-gradient(135deg, #f8f9fa 0%, #eef1f7 100%);
         padding: 120px 0 70px;
         position: relative;
         overflow: hidden;
       }
-      .legal-hero::before {
-        content: '';
-        position: absolute;
-        inset: 0;
-        background-image: radial-gradient(circle at 20% 50%, rgba(31, 107, 255, 0.15) 0%, transparent 50%),
-                          radial-gradient(circle at 80% 20%, rgba(100, 50, 200, 0.12) 0%, transparent 40%);
-      }
       .legal-hero .container { position: relative; z-index: 1; }
-      .legal-hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; }
-      .legal-hero p  { color: rgba(255,255,255,.65); max-width: 560px; }
+      .legal-hero h1 { color: #111; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; }
+      .legal-hero p  { color: #555; max-width: 560px; }
 
       .legal-badge {
         display: inline-block;
-        background: rgba(255,255,255,.1);
-        border: 1px solid rgba(255,255,255,.15);
-        color: rgba(255,255,255,.8);
+        background: rgba(0,0,0,.06);
+        border: 1px solid rgba(0,0,0,.1);
+        color: #444;
         font-size: .75rem;
         letter-spacing: .08em;
         text-transform: uppercase;
@@ -173,35 +166,24 @@
       .info-card i { color: var(--bs-primary); font-size: 1.2rem; margin-top: 2px; }
       .info-card p { margin: 0; font-size: .9rem; opacity: .9; }
 
-      /* Book Demo button on dark navbar */
-      .fbs__net-navbar .btn.btn-primary {
-        background-color: #fff !important;
-        color: #000 !important;
-        border-color: #fff !important;
-      }
-      .fbs__net-navbar .btn.btn-primary:hover {
-        background-color: rgba(255,255,255,.85) !important;
-        border-color: rgba(255,255,255,.85) !important;
-      }
-
-      /* Navbar white text override */
+      /* Navbar dark text override */
       .fbs__net-navbar.dark a,
       .fbs__net-navbar.dark ul li a,
       .fbs__net-navbar.dark .nav-link,
       .fbs__net-navbar.dark .fbs__net-navbar-toggler {
-        color: #fff !important;
+        color: #111 !important;
       }
       .fbs__net-navbar.dark a:hover,
       .fbs__net-navbar.dark ul li a:hover {
-        color: rgba(255,255,255,.75) !important;
+        color: #444 !important;
       }
       .fbs__net-navbar.dark .fbs__net-navbar-toggler svg {
-        stroke: #fff;
+        stroke: #111;
       }
 
       /* Back link */
       .back-link {
-        color: #fff;
+        color: #111;
         text-decoration: none;
         font-size: .875rem;
         display: inline-flex;
@@ -210,7 +192,7 @@
         opacity: .85;
         transition: opacity .2s, color .2s;
       }
-      .back-link:hover { opacity: 1; color: #fff; }
+      .back-link:hover { opacity: 1; color: #111; }
 
     </style>
   </head>
@@ -221,16 +203,16 @@
       <div class="container d-flex align-items-center justify-content-between">
 
         <a class="navbar-brand w-auto" href="index.html">
-          <img class="logo dark img-fluid" src="assets/images/faithpod-logo-white.png" alt="Faithpod">
-          <img class="logo light img-fluid" src="assets/images/faithpod-logo-white.png" alt="Faithpod">
+          <img class="logo dark img-fluid" src="assets/images/faithpod-logo-black.png" alt="Faithpod">
+          <img class="logo light img-fluid" src="assets/images/faithpod-logo-black.png" alt="Faithpod">
         </a>
 
         <div class="offcanvas offcanvas-start w-75" id="fbs__net-navbars" tabindex="-1" aria-labelledby="fbs__net-navbarsLabel">
           <div class="offcanvas-header">
             <div class="offcanvas-header-logo">
               <a class="logo-link" id="fbs__net-navbarsLabel" href="index.html">
-                <img class="logo dark img-fluid" src="assets/images/faithpod-logo-white.png" alt="Faithpod">
-                <img class="logo light img-fluid" src="assets/images/faithpod-logo-white.png" alt="Faithpod">
+                <img class="logo dark img-fluid" src="assets/images/faithpod-logo-black.png" alt="Faithpod">
+                <img class="logo light img-fluid" src="assets/images/faithpod-logo-black.png" alt="Faithpod">
               </a>
             </div>
             <button class="btn-close btn-close-black" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
