@@ -9,11 +9,11 @@ Buy Pro
 [data-bs-theme=light] {
   --bs-body-bg: #ffffff;
   --bs-body-color: #494B5B;
-  --bs-primary: #215C5C;
+  --bs-primary: #000000;
   --bs-primary-rgb: 33, 92, 92;
   --bs-primary-hover: #144B4B;
   --bs-primary-hover-rgb: 20, 75, 75;
-  --bs-secondary: #CCE8C9;
+  --bs-secondary: #b5b5b5;
   --bs-secondary-rgb: 204, 232, 201;
   --bs-heading-color: #16181B;
   --inverse-color: #494B5B;
@@ -1269,4 +1269,10 @@ h6 {
 #platformCarousel .carousel-control-prev:hover,
 #platformCarousel .carousel-control-next:hover {
   opacity: 1;
+}
+
+/* Faithpod logo sizing */
+img.logo {
+  height: 58px;
+  width: auto;
 }
