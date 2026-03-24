@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/ambrosembayi/Documents/website-projects/faithpod-landing-page/assets/css/style.css:*)"
+    ]
+  }
+}

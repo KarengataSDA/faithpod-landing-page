@@ -1241,3 +1241,32 @@ h6 {
   opacity: 1;
   visibility: visible;
 }
+/* Platform Screenshots Carousel */
+#platformCarousel {
+  padding-bottom: 2.5rem;
+}
+#platformCarousel .carousel-item {
+  transition: opacity 0.8s ease-in-out;
+}
+#platformCarousel .carousel-indicators {
+  bottom: 0;
+}
+#platformCarousel .carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.3;
+}
+#platformCarousel .carousel-indicators .active {
+  opacity: 1;
+}
+#platformCarousel .carousel-control-prev,
+#platformCarousel .carousel-control-next {
+  width: 3rem;
+  opacity: 0.5;
+}
+#platformCarousel .carousel-control-prev:hover,
+#platformCarousel .carousel-control-next:hover {
+  opacity: 1;
+}
